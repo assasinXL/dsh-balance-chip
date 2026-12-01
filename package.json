@@ -1,6 +1,6 @@
 {
   "name": "dsh-balance-chip",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A compact account-balance chip left of the composer mic buttons, reusing the bottom info bar's balance snapshot.",
   "type": "module",
   "main": "lib/index.js",
@@ -19,7 +19,13 @@
     },
     "client": {
       "platform": "web",
-      "inject": []
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
     },
     "compatibility": {
       "dsh": ">=0.2.0-rc.2"
